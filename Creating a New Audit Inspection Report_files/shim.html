@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://301e86fl0tp8uuhkkopj881skrnok99occruk18bq0ea9tlqbm-h842232647.scf.usercontent.goog/c43c3121-3916-4793-8f15-74fe0617fa8d -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjJkYmE3M2IxMjU1ZjVkYjU2ZDZhODNhYmE5YTA2Zjg5YzAwMDI1ZDciLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI4ZmM3ZGRkZmJhM2ItQ3JlYXRpbmdfTmV3X0F1ZGl0X0luc3BlY3Rpb25fUmVwb3J0X0ludGVyYWN0aXZlLmh0bWwtMzY3In0sImV4cCI6MTc2NTk1NTUxNiwiaWF0IjoxNzY1OTUxOTE2LCJhbGciOiJSUzI1NiJ9.C0AP3V0Gi_oPDigitilP2fB6-ck7uuT6JjefjVIXOX-qis-mG9pSj_LWBNZPRZ6josIMraoEWgyJsxrCej50UWjLyFDMIkWR8ENesNzdoivLEKkZeG4s0uWX5XoJ97rHCBlUkPke3KGFKdij3mDTmd7MF_beGcxSR04r9rHPEW0UF_R6lcdm2sUbe3S_deFY1cs9NEVmZCLc_2U1hNNc2H2Qx0i246xgDKy1aQDdCXq3HVB7f6oNq5I2HRkgU3vo3_c7frl0mvuruuSEJzmrzAU_goHLnFdSFFhNK49-20OGuBq-iDOOGjds_jzoDZkoB7dBMG2Qr13GB6Wb9792Kg","8fc7dddfba3b-Creating_New_Audit_Inspection_Report_Interactive.html-367")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือการสร้างรายงานการตรวจสอบ/การตรวจประเมินใหม่ (Interactive Guide)</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Warm Neutrals with Professional Blue Accents (SAFIR/Corporate feel) -->
+    <!-- Palette: Background #F9FAFB (Gray-50), Surface #FFFFFF, Text #1F2937 (Gray-800), Primary #0F172A (Slate-900), Accent #3B82F6 (Blue-500) -->
+    <style>
+        body { font-family: 'Sarabun', sans-serif; background-color: #F3F4F6; color: #1F2937; }
+        .chart-container { 
+            position: relative; 
+            width: 100%; 
+            max-width: 600px; 
+            margin-left: auto; 
+            margin-right: auto; 
+            height: 300px; 
+            max-height: 400px; 
+        }
+        .step-active { border-left: 4px solid #3B82F6; background-color: #EFF6FF; }
+        .tab-btn.active { border-bottom: 2px solid #3B82F6; color: #3B82F6; font-weight: bold; }
+        /* Custom scrollbar for better look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.left-3{left:0.75rem}.right-0{right:0px}.top-0{top:0px}.top-2\.5{top:0.625rem}.z-10{z-index:10}.z-50{z-index:50}.col-span-1{grid-column:span 1 / span 1}.col-span-2{grid-column:span 2 / span 2}.mx-auto{margin-left:auto;margin-right:auto}.-mr-10{margin-right:-2.5rem}.-mt-10{margin-top:-2.5rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-3{margin-left:0.75rem}.ml-4{margin-left:1rem}.mr-1{margin-right:0.25rem}.mr-3{margin-right:0.75rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-32{height:8rem}.h-40{height:10rem}.h-8{height:2rem}.h-\[400px\]{height:400px}.min-h-\[500px\]{min-height:500px}.min-h-screen{min-height:100vh}.w-24{width:6rem}.w-3\/4{width:75%}.w-40{width:10rem}.w-5\/6{width:83.333333%}.w-64{width:16rem}.w-8{width:2rem}.w-full{width:100%}.min-w-full{min-width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.flex-shrink-0{flex-shrink:0}.flex-grow{flex-grow:1}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-200 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(226 232 240 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-r{border-top-right-radius:0.25rem;border-bottom-right-radius:0.25rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-4{border-left-width:4px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.border-blue-300{--tw-border-opacity:1;border-color:rgb(147 197 253 / var(--tw-border-opacity, 1))}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))}.border-green-400{--tw-border-opacity:1;border-color:rgb(74 222 128 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-yellow-100{--tw-border-opacity:1;border-color:rgb(254 249 195 / var(--tw-border-opacity, 1))}.border-slate-600{--tw-border-opacity:1;border-color:rgb(71 85 105 / var(--tw-border-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-red-100{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.p-0{padding:0px}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.pl-3{padding-left:0.75rem}.pl-8{padding-left:2rem}.pr-4{padding-right:1rem}.pt-4{padding-top:1rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-5{line-height:1.25rem}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-green-800{--tw-text-opacity:1;color:rgb(22 101 52 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-800{--tw-text-opacity:1;color:rgb(133 77 14 / var(--tw-text-opacity, 1))}.text-red-800{--tw-text-opacity:1;color:rgb(153 27 27 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.opacity-20{opacity:0.2}.opacity-50{opacity:0.5}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-blue-300{--tw-ring-opacity:1;--tw-ring-color:rgb(147 197 253 / var(--tw-ring-opacity, 1))}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-green-700:hover{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-600:hover{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:text-blue-400:hover{--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.hover\:text-slate-800:hover{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-blue-200:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(191 219 254 / var(--tw-ring-opacity, 1))}.focus\:ring-blue-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(59 130 246 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:block{display:block}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:mt-0{margin-top:0px}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="bg-slate-50 min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <nav class="bg-slate-900 text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold tracking-wide">SAFIR Guide</span>
+                    <span class="ml-4 text-sm text-slate-400 hidden sm:block">| คู่มือการสร้างรายงานการตรวจสอบ/การตรวจประเมินใหม่</span>
+                </div>
+                <div class="flex space-x-4 text-sm">
+                    <button onclick="scrollToSection(&#39;simulation&#39;)" class="hover:text-blue-400 transition">จำลองการสร้าง</button>
+                    <button onclick="scrollToSection(&#39;reference&#39;)" class="hover:text-blue-400 transition">คำอธิบายข้อมูล</button>
+                    <button onclick="scrollToSection(&#39;workflow&#39;)" class="hover:text-blue-400 transition">ขั้นตอนถัดไป</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+        <!-- Header / Intro Section -->
+        <header class="text-center space-y-4 mb-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-slate-800">การสร้างรายงานการตรวจสอบและตรวจประเมิน</h1>
+            <p class="text-slate-600 max-w-2xl mx-auto text-lg">
+                เรียนรู้วิธีการสร้างรายงานใหม่ (Audit/Inspection Report) ในระบบผ่านแบบจำลองเชิงโต้ตอบ ตั้งแต่เริ่มต้นจนถึงการบันทึกสถานะ "ร่าง" (Draft)
+            </p>
+            
+            <!-- Key Rule Alert -->
+            <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r shadow-sm max-w-3xl mx-auto text-left mt-6">
+                <div class="flex">
+                    <div class="flex-shrink-0">
+                        <span class="text-2xl">⚠️</span>
+                    </div>
+                    <div class="ml-3">
+                        <h3 class="text-sm font-medium text-amber-800">ข้อควรระวัง: กฎการสร้างรายงาน</h3>
+                        <div class="mt-2 text-sm text-amber-700">
+                            <p>คุณสามารถสร้างรหัสการตรวจสอบ/การตรวจประเมินได้เพียง <strong>1 รหัสต่อ 1 รายงาน</strong> สำหรับเรือแต่ละลำ เพื่อป้องกันความซ้ำซ้อน ต้องปิดรายงานเดิมก่อนจึงจะสร้างใหม่ได้</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- SECTION 1: Interactive Simulation (The Core) -->
+        <section id="simulation" class="bg-white rounded-xl shadow-md overflow-hidden border border-slate-200">
+            <div class="bg-slate-50 px-6 py-4 border-b border-slate-200 flex justify-between items-center">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-800">1. จำลองขั้นตอนการสร้างรายงาน (Simulation)</h2>
+                    <p class="text-sm text-slate-500">ลองคลิกและกรอกข้อมูลตามขั้นตอนจริงในระบบ</p>
+                </div>
+                <div class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full font-semibold" id="sim-status">สถานะ: รอการดำเนินการ</div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 min-h-[500px]">
+                <!-- Guide/Instructions Panel -->
+                <div class="col-span-1 bg-slate-50 p-6 border-r border-slate-200">
+                    <h3 class="font-bold text-slate-700 mb-4 uppercase text-xs tracking-wider">ขั้นตอนการทำงาน</h3>
+                    <div class="space-y-4" id="step-list">
+                        <div id="step-1-guide" class="step-active p-3 rounded transition-all cursor-pointer">
+                            <h4 class="font-bold text-sm">1. เริ่มต้นที่หน้าภาพรวม</h4>
+                            <p class="text-xs text-slate-600 mt-1">คลิกปุ่ม "New" บนแถบเครื่องมือเพื่อเริ่มสร้างรายงาน</p>
+                        </div>
+                        <div id="step-2-guide" class="p-3 rounded transition-all opacity-50">
+                            <h4 class="font-bold text-sm">2. กำหนดประเภทและสถานที่</h4>
+                            <p class="text-xs text-slate-600 mt-1">เลือกประเภท (Audit/Inspection) และระบุเรือหรือสถานที่ในหน้าต่าง Popup</p>
+                        </div>
+                        <div id="step-3-guide" class="p-3 rounded transition-all opacity-50">
+                            <h4 class="font-bold text-sm">3. กรอกรายละเอียดหลัก</h4>
+                            <p class="text-xs text-slate-600 mt-1">กรอกข้อมูลในแท็บ General เช่น ชื่อรายงาน, ผู้รับผิดชอบ</p>
+                        </div>
+                        <div id="step-4-guide" class="p-3 rounded transition-all opacity-50">
+                            <h4 class="font-bold text-sm">4. บันทึกรายงาน</h4>
+                            <p class="text-xs text-slate-600 mt-1">กด Save เพื่อสร้างรายงาน สถานะจะเปลี่ยนเป็น 'Draft'</p>
+                        </div>
+                    </div>
+                    <button onclick="resetSimulation()" class="mt-8 w-full py-2 border border-slate-300 rounded text-sm text-slate-600 hover:bg-white hover:text-slate-800 transition">รีเซ็ตแบบจำลอง</button>
+                </div>
+
+                <!-- Interactive UI Mockup Panel -->
+                <div class="col-span-1 lg:col-span-2 p-8 relative bg-slate-100 flex items-center justify-center">
+                    
+                    <!-- Screen 1: Overview Dashboard Mockup -->
+                    <div id="screen-overview" class="w-full max-w-2xl bg-white rounded shadow-lg border border-slate-300 p-4 transition-all duration-300">
+                        <div class="flex justify-between items-center mb-6 border-b pb-2">
+                            <div class="text-slate-700 font-bold">SAFIR - Audits &amp; Inspections Overview</div>
+                            <div class="flex space-x-2">
+                                <button class="bg-slate-200 text-slate-400 px-3 py-1 rounded text-xs cursor-not-allowed">Search</button>
+                                <button onclick="openModal()" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-1 rounded text-xs font-bold animate-pulse shadow-lg ring-2 ring-blue-300">New +</button>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="h-8 bg-slate-100 rounded w-full"></div>
+                            <div class="h-8 bg-slate-100 rounded w-3/4"></div>
+                            <div class="h-8 bg-slate-100 rounded w-5/6"></div>
+                            <div class="h-32 bg-slate-50 border border-dashed border-slate-300 rounded flex items-center justify-center text-slate-400 text-sm">
+                                รายการรายงานแสดงที่นี่
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Screen 2: Popup Modal Mockup (Hidden initially) -->
+                    <div id="screen-modal" class="hidden absolute z-10 bg-white rounded-lg shadow-2xl border border-slate-300 w-full max-w-md p-0 overflow-hidden">
+                        <div class="bg-blue-600 text-white px-4 py-2 flex justify-between items-center">
+                            <span class="font-bold text-sm">New Audit or Inspection</span>
+                            <span class="cursor-pointer" onclick="closeModal()">×</span>
+                        </div>
+                        <div class="p-6 space-y-4 text-sm">
+                            <!-- Report Type -->
+                            <div class="border p-3 rounded bg-slate-50">
+                                <span class="block font-bold mb-2 text-slate-700">Report Type</span>
+                                <div class="flex space-x-4">
+                                    <label class="flex items-center cursor-pointer"><input type="radio" name="rtype" class="mr-1" checked=""> Audit</label>
+                                    <label class="flex items-center cursor-pointer"><input type="radio" name="rtype" class="mr-1"> Inspection</label>
+                                </div>
+                                <label class="flex items-center mt-2 text-xs text-slate-500"><input type="checkbox" class="mr-1"> Quick Wizard</label>
+                            </div>
+
+                            <!-- Details -->
+                            <div class="space-y-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="w-24 text-right font-medium text-slate-600">Category:</span>
+                                    <div class="flex space-x-3">
+                                        <label class="flex items-center"><input type="radio" name="cat" checked=""> Internal</label>
+                                        <label class="flex items-center"><input type="radio" name="cat"> External</label>
+                                    </div>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <span class="w-24 text-right font-medium text-slate-600">*Vessel:</span>
+                                    <select id="sim-vessel" class="flex-1 border p-1 rounded bg-white">
+                                        <option>MT Asian Feeder</option>
+                                        <option>Select Vessel...</option>
+                                    </select>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <span class="w-24 text-right font-medium text-slate-600">*Audit Type:</span>
+                                    <select class="flex-1 border p-1 rounded bg-white">
+                                        <option>Annual Safety</option>
+                                        <option>ISM Audit</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="flex justify-end space-x-2 mt-4 pt-4 border-t">
+                                <button onclick="confirmModal()" class="bg-blue-600 text-white px-4 py-1 rounded hover:bg-blue-700">OK</button>
+                                <button onclick="closeModal()" class="bg-slate-200 text-slate-700 px-4 py-1 rounded hover:bg-slate-300">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Screen 3: Detail Form Mockup (Hidden initially) -->
+                    <div id="screen-form" class="hidden w-full max-w-3xl bg-white rounded shadow-lg border border-slate-300 flex flex-col h-[400px]">
+                        <!-- Toolbar -->
+                        <div class="bg-slate-100 border-b p-2 flex space-x-2">
+                            <button onclick="saveReport()" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-xs flex items-center shadow-sm">
+                                <span class="mr-1">💾</span> Save
+                            </button>
+                            <button class="bg-slate-200 text-slate-500 px-3 py-1 rounded text-xs cursor-not-allowed">Print</button>
+                        </div>
+                        <!-- Tabs -->
+                        <div class="flex border-b text-xs px-2 bg-slate-50 overflow-x-auto">
+                            <div class="px-3 py-2 tab-btn active border-b-2 border-blue-500 font-bold bg-white">General</div>
+                            <div class="px-3 py-2 text-slate-500">Planning</div>
+                            <div class="px-3 py-2 text-slate-500">Audit</div>
+                            <div class="px-3 py-2 text-slate-500">Non-Conformities</div>
+                        </div>
+                        <!-- Form Content -->
+                        <div class="p-6 overflow-y-auto grid grid-cols-2 gap-4 text-sm bg-white">
+                            <div class="col-span-1">
+                                <label class="block text-xs font-bold text-slate-500 uppercase">Vessel</label>
+                                <input type="text" value="MT Asian Feeder" class="w-full border p-1 rounded bg-slate-50 text-slate-500" readonly="">
+                            </div>
+                            <div class="col-span-1">
+                                <label class="block text-xs font-bold text-slate-700 uppercase">* Report Title</label>
+                                <input type="text" placeholder="e.g. Q3 Internal Audit" class="w-full border border-blue-300 p-1 rounded bg-white focus:ring-2 focus:ring-blue-200">
+                            </div>
+                            <div class="col-span-1">
+                                <label class="block text-xs font-bold text-slate-700 uppercase">Responsible</label>
+                                <select class="w-full border p-1 rounded"><option>Capt. Somsak</option></select>
+                            </div>
+                            <div class="col-span-1">
+                                <label class="block text-xs font-bold text-slate-700 uppercase">Category</label>
+                                <input type="text" value="Internal" class="w-full border p-1 rounded bg-slate-50" readonly="">
+                            </div>
+                            <div class="col-span-2 mt-4 p-3 bg-yellow-50 rounded border border-yellow-100 text-xs text-yellow-800">
+                                💡 <strong>Tip:</strong> กรอกข้อมูลที่มีเครื่องหมาย * ให้ครบถ้วนก่อนบันทึก
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Success Message (Hidden) -->
+                    <div id="success-msg" class="hidden absolute bg-green-100 border border-green-400 text-green-800 px-6 py-4 rounded-lg shadow-xl text-center">
+                        <div class="text-3xl mb-2">✅</div>
+                        <h3 class="font-bold text-lg">บันทึกสำเร็จ!</h3>
+                        <p>รายงานถูกสร้างด้วยสถานะ: <strong>Draft</strong></p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Data & Structure (Chart.js) -->
+        <section id="structure-viz" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Chart 1: Report Lifecycle -->
+            <div class="bg-white p-6 rounded-xl shadow-md border border-slate-200">
+                <div class="mb-4">
+                    <h2 class="text-lg font-bold text-slate-800 border-l-4 border-blue-500 pl-3">วงจรชีวิตรายงาน (Report Lifecycle)</h2>
+                    <p class="text-sm text-slate-500 mt-1 pl-3">ภาพรวมสถานะของรายงานหลังจากถูกสร้างขึ้น</p>
+                </div>
+                <div class="chart-container">
+                    <canvas id="lifecycleChart" width="433" height="240" style="display: block; box-sizing: border-box; height: 300px; width: 541.25px;"></canvas>
+                </div>
+                <p class="text-xs text-center text-slate-400 mt-2">เมื่อกด Save สถานะจะเริ่มที่ Draft</p>
+            </div>
+
+            <!-- Chart 2: Information Structure -->
+            <div class="bg-white p-6 rounded-xl shadow-md border border-slate-200">
+                <div class="mb-4">
+                    <h2 class="text-lg font-bold text-slate-800 border-l-4 border-emerald-500 pl-3">องค์ประกอบข้อมูลหลัก</h2>
+                    <p class="text-sm text-slate-500 mt-1 pl-3">สัดส่วนความสำคัญของข้อมูลที่ต้องระบุในรายงาน</p>
+                </div>
+                <div class="chart-container">
+                    <canvas id="dataStructureChart" width="433" height="240" style="display: block; box-sizing: border-box; height: 300px; width: 541.25px;"></canvas>
+                </div>
+                <p class="text-xs text-center text-slate-400 mt-2">ข้อมูลในแท็บ General เป็นพื้นฐานสำคัญที่สุด</p>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Field Dictionary (Filterable) -->
+        <section id="reference" class="bg-white rounded-xl shadow-md border border-slate-200 p-6">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-800">2. คำอธิบายข้อมูล (Field Reference)</h2>
+                    <p class="text-sm text-slate-500">ความหมายของช่องข้อมูลสำคัญในแท็บ General</p>
+                </div>
+                <div class="mt-4 md:mt-0 relative">
+                    <input type="text" id="field-search" placeholder="ค้นหาชื่อช่องข้อมูล..." class="pl-8 pr-4 py-2 border border-slate-300 rounded-full text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none w-64">
+                    <span class="absolute left-3 top-2.5 text-slate-400 text-xs">🔍</span>
+                </div>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-slate-200">
+                    <thead class="bg-slate-50">
+                        <tr>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">ชื่อช่องข้อมูล (Field)</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">คำอธิบาย (Description)</th>
+                            <th scope="col" class="px-6 py-3 text-center text-xs font-medium text-slate-500 uppercase tracking-wider">ประเภท</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-slate-200" id="dictionary-body">
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Vessel (ลำเรือ)</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">ชื่อของลำเรือที่เป็นที่มาของรายงาน ใช้ฟังก์ชัน ค้นหา (Lookup) เพื่อเลือกลำเรืออื่น หากจำเป็น</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-red-100 text-red-800">
+                                    Mandatory (*)
+                                </span>
+                            </td>
+                        </tr>
+                    
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Report Title (ชื่อรายงาน)</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">ชื่อย่อและชัดเจนสำหรับรายงานการตรวจสอบ/การตรวจประเมินนี้</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-slate-100 text-slate-800">
+                                    Text
+                                </span>
+                            </td>
+                        </tr>
+                    
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Confidential (เป็นความลับ)</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">ตั้งค่ารายงานให้เป็นความลับ เฉพาะผู้ใช้ที่มีสิทธิ์จึงจะเข้าถึงได้</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-slate-100 text-slate-800">
+                                    Checkbox
+                                </span>
+                            </td>
+                        </tr>
+                    
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Category (ประเภท)</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">จะถูกตั้งค่าเริ่มต้นตามประเภทที่เลือกเมื่อตอนสร้างรายงาน (Internal/External)</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-slate-100 text-slate-800">
+                                    Auto
+                                </span>
+                            </td>
+                        </tr>
+                    
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Last Audit Date</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">วันที่ตรวจประเมินครั้งล่าสุด (หากเคยมีการตรวจประเมินเดียวกันบนเรือลำนี้)</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-slate-100 text-slate-800">
+                                    System Date
+                                </span>
+                            </td>
+                        </tr>
+                    
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Authority (หน่วยงาน)</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">เลือกหน่วยงานที่จะจัดการการตรวจสอบ</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-slate-100 text-slate-800">
+                                    Select
+                                </span>
+                            </td>
+                        </tr>
+                    
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Responsible (ผู้รับผิดชอบ)</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">บุคคลที่รับผิดชอบในการตรวจสอบ ติดตามผล และวิเคราะห์รายงาน</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-slate-100 text-slate-800">
+                                    Person
+                                </span>
+                            </td>
+                        </tr>
+                    
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Report Author</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">ผู้เขียนรายงานนี้</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-slate-100 text-slate-800">
+                                    Person
+                                </span>
+                            </td>
+                        </tr>
+                    
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Person in Charge</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">กรอกชื่อบุคคลที่รับผิดชอบรายงานนี้</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-slate-100 text-slate-800">
+                                    Text
+                                </span>
+                            </td>
+                        </tr>
+                    
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">User Report No.</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">หมายเลขรายงานเฉพาะของบริษัทเพื่อระบุรายงาน</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-slate-100 text-slate-800">
+                                    Ref No.
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div id="no-results" class="hidden text-center py-8 text-slate-500 text-sm">ไม่พบข้อมูลที่ค้นหา</div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: What's Next (Interactive Checklist) -->
+        <section id="workflow" class="bg-slate-800 text-white rounded-xl shadow-md p-8 relative overflow-hidden">
+            <div class="absolute top-0 right-0 -mr-10 -mt-10 w-40 h-40 bg-blue-500 rounded-full opacity-20 blur-3xl"></div>
+            
+            <h2 class="text-2xl font-bold mb-6 flex items-center">
+                <span class="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm mr-3">3</span>
+                ขั้นตอนถัดไป (Next Steps)
+            </h2>
+            <p class="text-slate-300 mb-8 max-w-3xl">หลังจากสร้างรายงานและได้สถานะ Draft แล้ว คุณต้องดำเนินการอัปเดตข้อมูลในแท็บอื่นๆ ให้ครบถ้วนดังนี้ (คลิกเพื่อดูรายละเอียด):</p>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4" id="next-tabs-container">
+                <!-- JS Populated Tabs -->
+            <div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Planning (การวางแผน)</div><div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Self Assessment (ประเมินตนเอง)</div><div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Audit (การตรวจประเมิน)</div><div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Inspection (การตรวจสอบ)</div><div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Non-Conformities (NC)</div><div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Observations (ข้อสังเกต)</div><div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Deficiencies (ข้อบกพร่อง)</div><div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Defects/Claims</div><div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Discussion (การอภิปราย)</div><div class="bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600">Documents (เอกสารแนบ)</div></div>
+
+            <div class="mt-8 pt-8 border-t border-slate-700 grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-slate-400">
+                <div>
+                    <strong class="text-white block mb-2">💡 ทิปส์เพิ่มเติม</strong>
+                    หากต้องการค้นหา หรือแก้ไขรายงานในภายหลัง ให้ใช้เมนู "Search Reports" ในหน้า Overview
+                </div>
+                <div>
+                    <strong class="text-white block mb-2">📋 การจัดการ</strong>
+                    คุณสามารถลบ (Delete) หรือพิมพ์ (Print) รายงานได้จากหน้ารายละเอียดเมื่อข้อมูลครบถ้วนแล้ว
+                </div>
+                <div>
+                    <strong class="text-white block mb-2">🔒 ความปลอดภัย</strong>
+                    หากติ๊กช่อง "Confidential" เฉพาะผู้ที่มีสิทธิ์เท่านั้นที่จะเห็นรายงานนี้
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-8 text-center text-sm border-t border-slate-800">
+        <p>สร้างขึ้นตามคู่มือ Creating a New Audit/Inspection Report.pdf</p>
+    </footer>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // --- DATA STORE ---
+        const fieldData = [
+            { field: "Vessel (ลำเรือ)", desc: "ชื่อของลำเรือที่เป็นที่มาของรายงาน ใช้ฟังก์ชัน ค้นหา (Lookup) เพื่อเลือกลำเรืออื่น หากจำเป็น", type: "Mandatory (*)" },
+            { field: "Report Title (ชื่อรายงาน)", desc: "ชื่อย่อและชัดเจนสำหรับรายงานการตรวจสอบ/การตรวจประเมินนี้", type: "Text" },
+            { field: "Confidential (เป็นความลับ)", desc: "ตั้งค่ารายงานให้เป็นความลับ เฉพาะผู้ใช้ที่มีสิทธิ์จึงจะเข้าถึงได้", type: "Checkbox" },
+            { field: "Category (ประเภท)", desc: "จะถูกตั้งค่าเริ่มต้นตามประเภทที่เลือกเมื่อตอนสร้างรายงาน (Internal/External)", type: "Auto" },
+            { field: "Last Audit Date", desc: "วันที่ตรวจประเมินครั้งล่าสุด (หากเคยมีการตรวจประเมินเดียวกันบนเรือลำนี้)", type: "System Date" },
+            { field: "Authority (หน่วยงาน)", desc: "เลือกหน่วยงานที่จะจัดการการตรวจสอบ", type: "Select" },
+            { field: "Responsible (ผู้รับผิดชอบ)", desc: "บุคคลที่รับผิดชอบในการตรวจสอบ ติดตามผล และวิเคราะห์รายงาน", type: "Person" },
+            { field: "Report Author", desc: "ผู้เขียนรายงานนี้", type: "Person" },
+            { field: "Person in Charge", desc: "กรอกชื่อบุคคลที่รับผิดชอบรายงานนี้", type: "Text" },
+            { field: "User Report No.", desc: "หมายเลขรายงานเฉพาะของบริษัทเพื่อระบุรายงาน", type: "Ref No." }
+        ];
+
+        const nextSteps = [
+            "Planning (การวางแผน)",
+            "Self Assessment (ประเมินตนเอง)",
+            "Audit (การตรวจประเมิน)",
+            "Inspection (การตรวจสอบ)",
+            "Non-Conformities (NC)",
+            "Observations (ข้อสังเกต)",
+            "Deficiencies (ข้อบกพร่อง)",
+            "Defects/Claims",
+            "Discussion (การอภิปราย)",
+            "Documents (เอกสารแนบ)"
+        ];
+
+        // --- SIMULATION STATE ---
+        let currentStep = 1;
+
+        // --- DOM ELEMENTS ---
+        const stepGuides = [
+            document.getElementById('step-1-guide'),
+            document.getElementById('step-2-guide'),
+            document.getElementById('step-3-guide'),
+            document.getElementById('step-4-guide')
+        ];
+        
+        const screens = {
+            overview: document.getElementById('screen-overview'),
+            modal: document.getElementById('screen-modal'),
+            form: document.getElementById('screen-form')
+        };
+        
+        const statusBadge = document.getElementById('sim-status');
+        const successMsg = document.getElementById('success-msg');
+
+        // --- SIMULATION FUNCTIONS ---
+        function updateStepsUI(step) {
+            stepGuides.forEach((el, index) => {
+                if (index + 1 === step) {
+                    el.classList.add('step-active');
+                    el.classList.remove('opacity-50');
+                } else {
+                    el.classList.remove('step-active');
+                    if(index + 1 > step) el.classList.add('opacity-50');
+                    else el.classList.remove('opacity-50'); // Past steps visible but not active
+                }
+            });
+        }
+
+        function openModal() {
+            if(currentStep !== 1) return;
+            currentStep = 2;
+            screens.overview.classList.add('opacity-50', 'blur-sm'); // Dim overview
+            screens.modal.classList.remove('hidden');
+            screens.modal.classList.add('animate-fade-in-up'); // Add animation class if needed
+            updateStepsUI(currentStep);
+            statusBadge.innerText = "สถานะ: กำลังเลือกประเภท";
+            statusBadge.className = "text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full font-semibold";
+        }
+
+        function closeModal() {
+            // Reset to step 1
+            currentStep = 1;
+            screens.overview.classList.remove('opacity-50', 'blur-sm');
+            screens.modal.classList.add('hidden');
+            screens.form.classList.add('hidden');
+            successMsg.classList.add('hidden');
+            updateStepsUI(currentStep);
+            statusBadge.innerText = "สถานะ: รอการดำเนินการ";
+            statusBadge.className = "text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full font-semibold";
+        }
+
+        function confirmModal() {
+            if(currentStep !== 2) return;
+            currentStep = 3;
+            screens.modal.classList.add('hidden');
+            screens.overview.classList.add('hidden'); // Hide overview completely
+            screens.form.classList.remove('hidden');
+            updateStepsUI(currentStep);
+            statusBadge.innerText = "สถานะ: กำลังกรอกข้อมูล";
+            statusBadge.className = "text-xs bg-indigo-100 text-indigo-800 px-2 py-1 rounded-full font-semibold";
+        }
+
+        function saveReport() {
+            if(currentStep !== 3) return;
+            currentStep = 4;
+            updateStepsUI(currentStep);
+            
+            // Show Success
+            successMsg.classList.remove('hidden');
+            successMsg.classList.add('animate-bounce-in');
+            
+            statusBadge.innerText = "สถานะ: Draft (เสร็จสิ้น)";
+            statusBadge.className = "text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full font-semibold";
+
+            // Disable save button visually
+            const saveBtn = document.querySelector('#screen-form button.bg-green-600');
+            saveBtn.classList.add('opacity-50', 'cursor-not-allowed');
+            saveBtn.innerText = "Saved";
+        }
+
+        function resetSimulation() {
+            closeModal(); // Reuse close logic to reset
+            screens.overview.classList.remove('hidden');
+            const saveBtn = document.querySelector('#screen-form button.bg-green-600');
+            saveBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+            saveBtn.innerHTML = '<span class="mr-1">💾</span> Save';
+        }
+
+        // --- DICTIONARY FUNCTIONS ---
+        function renderDictionary(filter = "") {
+            const tbody = document.getElementById('dictionary-body');
+            const noResults = document.getElementById('no-results');
+            tbody.innerHTML = '';
+            
+            const filtered = fieldData.filter(item => 
+                item.field.toLowerCase().includes(filter.toLowerCase()) || 
+                item.desc.toLowerCase().includes(filter.toLowerCase())
+            );
+
+            if (filtered.length === 0) {
+                noResults.classList.remove('hidden');
+            } else {
+                noResults.classList.add('hidden');
+                filtered.forEach(item => {
+                    const row = `
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">${item.field}</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">${item.desc}</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center">
+                                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full ${item.type.includes('Mandatory') ? 'bg-red-100 text-red-800' : 'bg-slate-100 text-slate-800'}">
+                                    ${item.type}
+                                </span>
+                            </td>
+                        </tr>
+                    `;
+                    tbody.innerHTML += row;
+                });
+            }
+        }
+
+        // --- WORKFLOW TABS RENDER ---
+        function renderWorkflowTabs() {
+            const container = document.getElementById('next-tabs-container');
+            nextSteps.forEach((step, index) => {
+                const el = document.createElement('div');
+                el.className = 'bg-slate-700 hover:bg-blue-600 transition p-3 rounded cursor-pointer text-center text-sm font-medium border border-slate-600';
+                el.innerText = step;
+                el.onclick = () => {
+                    // Simple interaction feedback
+                    alert(`ขั้นตอน: ${step}\nต้องอัปเดตข้อมูลในส่วนนี้ให้ครบถ้วนก่อนส่งรายงาน`);
+                };
+                container.appendChild(el);
+            });
+        }
+
+        // --- CHARTS INITIALIZATION ---
+        function initCharts() {
+            // Chart 1: Lifecycle (Doughnut)
+            const ctx1 = document.getElementById('lifecycleChart').getContext('2d');
+            new Chart(ctx1, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Draft (สร้างใหม่)', 'Analysis (วิเคราะห์)', 'Closed (ปิดงาน)'],
+                    datasets: [{
+                        data: [1, 1, 1], // Equal weight for concept
+                        backgroundColor: ['#3B82F6', '#F59E0B', '#10B981'],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom' },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    const labels = [
+                                        'สถานะเริ่มต้นเมื่อกด Save',
+                                        'ส่งต่อเพื่อวิเคราะห์ข้อมูล',
+                                        'สถานะเมื่อดำเนินการเสร็จสิ้น'
+                                    ];
+                                    return labels[context.dataIndex];
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // Chart 2: Data Structure (Polar Area - purely conceptual for "Types of Info")
+            const ctx2 = document.getElementById('dataStructureChart').getContext('2d');
+            new Chart(ctx2, {
+                type: 'polarArea',
+                data: {
+                    labels: ['General Info', 'Audit/Insp Details', 'People involved', 'Reference Nos'],
+                    datasets: [{
+                        label: 'ความสำคัญ',
+                        data: [4, 3, 3, 2],
+                        backgroundColor: [
+                            'rgba(59, 130, 246, 0.7)',
+                            'rgba(16, 185, 129, 0.7)',
+                            'rgba(245, 158, 11, 0.7)',
+                            'rgba(107, 114, 128, 0.7)'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: { r: { display: false } }, // Hide scale for cleaner look
+                    plugins: {
+                        legend: { position: 'bottom' }
+                    }
+                }
+            });
+        }
+
+        // --- UTILS ---
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // --- INITIALIZATION ---
+        document.addEventListener('DOMContentLoaded', () => {
+            renderDictionary();
+            renderWorkflowTabs();
+            initCharts();
+
+            // Search Listener
+            document.getElementById('field-search').addEventListener('input', (e) => {
+                renderDictionary(e.target.value);
+            });
+        });
+
+    </script>
+
+    <!-- Placeholder Comments -->
+    <!-- Chosen Palette: Warm Neutrals (Slate-50/100) with Blue-600/500 Accents for a professional, software-documentation feel. Amber used for alerts. -->
+    
+    <!-- Application Structure Plan: 
+         Designed as an "Interactive Learning Module" rather than a static page. 
+         1. Header: Sets context and highlights the critical "One Code/One Report" rule immediately.
+         2. Simulation Section: The core value. Transforms the PDF's text instructions into a playable clickable walkthrough (Overview -> Modal -> Form -> Save). This is better than reading text.
+         3. Charts Section: Visualizes abstract concepts (Lifecycle, Data Types) to break up text density.
+         4. Reference Table: Filterable list of fields. Useful because the PDF lists many fields; a search bar makes this referenceable.
+         5. Workflow Grid: Visualizes the "Next Steps" (tabs) as clickable cards to encourage exploration of the post-creation process.
+    -->
+
+    <!-- Visualization & Content Choices:
+         - Report Info: "Status: Draft" -> Goal: Show outcome -> Method: Text Badge update in Sim -> Interaction: Appears on Save -> Justification: Immediate feedback.
+         - Report Info: "Lifecycle" -> Goal: Explain flow -> Method: Doughnut Chart -> Interaction: Tooltip explains stages -> Justification: Visualizes the text "Close an Audit" vs "Draft".
+         - Report Info: "Tabs List" -> Goal: Navigation overview -> Method: Grid of Cards -> Interaction: Click for alert info -> Justification: Better than a bulleted list.
+         - NO SVG/Mermaid confirmed. Used Chart.js for conceptual visuals.
+    -->
+
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+
+</body></html>
